@@ -14,6 +14,8 @@ Welcome to the Multi-Processing-and-Multi-Threading-Parallel-Processing- wiki!
         time.sleep(5)  # Simulate I/O-bound task taking 2 seconds
         print(f"Finished I/O-bound task {task_id}")
 
+
+
     if __name__ == "__main__":
         # Create multiple threads to execute I/O-bound tasks concurrently
         threads = [] #creates an empty list threads. This list will be used to keep references to the individual thread objects that will be 
@@ -38,3 +40,35 @@ Welcome to the Multi-Processing-and-Multi-Threading-Parallel-Processing- wiki!
          print("All tasks completed")
 
 <img width="1022" alt="Screen Shot 2024-01-13 at 11 14 59 PM" src="https://github.com/mousavibehnam85/Multi-Processing-and-Multi-Threading-Parallel-Processing-/assets/154640858/da434fe4-553e-4b2b-a025-08664cf5d3eb">
+
+
+# Another very similar code:
+
+     #### Parallelism
+
+     import threading
+     import time
+
+      # Function to simulate a task that takes some time
+     def task(task_id):
+         print(f"Task {task_id} started")
+         time.sleep(4)  # Simulate the task taking 2 seconds
+         print(f"Task {task_id} finished")
+
+     if __name__ == "__main__":
+         num_tasks = 5
+
+         # Creating and starting threads to execute tasks
+         threads = []
+         for i in range(num_tasks):
+             thread = threading.Thread(target=task, args=(i,))# probably gives an index in a array form to thread variable
+             threads.append(thread)
+             thread.start()# executes what is written for thread = 
+
+         # Waiting for all threads to complete
+         for thread in threads:
+             thread.join()
+
+         print("All tasks completed")
+
+<img width="1020" alt="Screen Shot 2024-01-13 at 11 20 03 PM" src="https://github.com/mousavibehnam85/Multi-Processing-and-Multi-Threading-Parallel-Processing-/assets/154640858/db52d5ad-ab8c-4d93-bc8d-f0b48ee1f7f6">
