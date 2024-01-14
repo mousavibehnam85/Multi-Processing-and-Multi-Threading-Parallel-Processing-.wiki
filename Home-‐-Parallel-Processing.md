@@ -71,4 +71,4 @@ Welcome to the Multi-Processing-and-Multi-Threading-Parallel-Processing- wiki!
 
          print("All tasks completed")
 
-<img width="1020" alt="Screen Shot 2024-01-13 at 11 20 03 PM" src="https://github.com/mousavibehnam85/Multi-Processing-and-Multi-Threading-Parallel-Processing-/assets/154640858/db52d5ad-ab8c-4d93-bc8d-f0b48ee1f7f6">
+<img width="1021" alt="Screen Shot 2024-01-13 at 11 20 39 PM" src="https://github.com/mousavibehnam85/Multi-Processing-and-Multi-Threading-Parallel-Processing-/assets/154640858/a10001d9-bd05-4a97-87ff-ebba6f2ac341">
