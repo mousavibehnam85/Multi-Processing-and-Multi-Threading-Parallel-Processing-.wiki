@@ -28,6 +28,8 @@
 
          # Wait for all processes to complete
          for process in processes:
+
+# process.join() method is used to wait for each individual process to complete before moving on
              process.join()
 
          print("All tasks completed")
