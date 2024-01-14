@@ -35,4 +35,4 @@
 <img width="1014" alt="Screen Shot 2024-01-13 at 11 30 02 PM" src="https://github.com/mousavibehnam85/Multi-Processing-and-Multi-Threading-Parallel-Processing-/assets/154640858/bd75c8e9-c3b6-45a4-acd0-e7c0c0e770d1">
 
 
-# The solution is solved by geneating a "tasks.py" file
+# The problem is solved by geneating a "tasks.py" file
