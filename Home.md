@@ -1,1 +1,1 @@
-# Please see the left hand side tabs to view the projects
+# Please see the right hand side tabs to view the projects
